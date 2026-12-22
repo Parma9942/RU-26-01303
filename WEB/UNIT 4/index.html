@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CalcPro | Simple Calculator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="calculator" aria-labelledby="calculator-title">
+      <header class="calculator-header">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">+</span>
+          <div>
+            <p>CalcPro</p>
+            <span>Simple calculator</span>
+          </div>
+        </div>
+        <span class="status"><i></i> Ready</span>
+      </header>
+
+      <div class="calculator-body">
+        <div class="heading">
+          <p>Arithmetic workspace</p>
+          <h1 id="calculator-title">Calculate two numbers</h1>
+        </div>
+
+        <div class="inputs">
+          <label class="field">
+            <span>First number</span>
+            <input id="number-one" type="number" step="any" placeholder="0" autocomplete="off">
+          </label>
+
+          <label class="field">
+            <span>Second number</span>
+            <input id="number-two" type="number" step="any" placeholder="0" autocomplete="off">
+          </label>
+        </div>
+
+        <div class="operations" aria-label="Calculator operations">
+          <button type="button" class="operation" data-operation="add" title="Addition">
+            <span>+</span><small>Add</small>
+          </button>
+          <button type="button" class="operation" data-operation="subtract" title="Subtraction">
+            <span>−</span><small>Subtract</small>
+          </button>
+          <button type="button" class="operation" data-operation="multiply" title="Multiplication">
+            <span>×</span><small>Multiply</small>
+          </button>
+          <button type="button" class="operation" data-operation="divide" title="Division">
+            <span>÷</span><small>Divide</small>
+          </button>
+        </div>
+
+        <section class="result-panel" aria-live="polite">
+          <div>
+            <span>Result</span>
+            <strong id="result">—</strong>
+          </div>
+          <button id="reset" type="button" class="reset">Clear</button>
+        </section>
+
+        <p id="message" class="message" role="alert"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

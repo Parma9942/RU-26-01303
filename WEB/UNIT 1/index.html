@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parmanand kumar | Personal Profile</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #d9d9d9;
+            color: #333;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .page {
+            width: 92%;
+            max-width: 1080px;
+            margin: 30px auto;
+            display: grid;
+            grid-template-columns: 270px 1fr;
+            gap: 22px;
+            align-items: start;
+        }
+
+        .card {
+            background: #fff;
+            border: 1px solid #ececec;
+            border-radius: 10px;
+            box-shadow: 0 2px 7px rgba(0, 0, 0, 0.14);
+        }
+
+        .profile {
+            padding: 16px 25px 28px;
+        }
+
+        .avatar {
+            width: 56px;
+            height: 56px;
+            margin: 0 auto 12px;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            background: #111;
+            color: #fff;
+            border: 3px solid #dfe3e8;
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        .profile h2 {
+            margin: 5px 0 14px;
+            text-align: center;
+            color: #222;
+            font-size: 15px;
+        }
+
+        .profile p {
+            margin: 0 0 12px;
+            color: #666;
+            font-size: 12px;
+            line-height: 1.75;
+        }
+
+        .profile strong,
+        .profile b,
+        .profile em {
+            color: #222;
+        }
+
+        .right-column {
+            display: grid;
+            gap: 22px;
+        }
+
+        .section {
+            padding: 20px 22px;
+        }
+
+        .section h2 {
+            margin: 0 0 14px;
+            color: #222;
+            font-size: 17px;
+        }
+
+        .education {
+            margin: 0;
+            padding: 0;
+            list-style-position: inside;
+            color: #555;
+            font-size: 12px;
+            line-height: 2.1;
+        }
+
+        .education strong {
+            color: #555;
+        }
+
+        .hobbies {
+            margin: 0;
+            padding-left: 18px;
+            color: #666;
+            font-size: 12px;
+            line-height: 2;
+        }
+
+        .bottom {
+            grid-column: 1 / -1;
+            display: grid;
+            grid-template-columns: 270px 1fr;
+            gap: 22px;
+        }
+
+        .skills {
+            min-height: 125px;
+        }
+
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .skill {
+            padding: 7px 14px;
+            border: 1px solid #edf0f3;
+            border-radius: 999px;
+            color: #444;
+            background: #fff;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+            font-size: 11px;
+            font-weight: 700;
+        }
+
+        .goal p {
+            margin: 0;
+            color: #555;
+            font-size: 12px;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 760px) {
+            .page,
+            .bottom {
+                grid-template-columns: 1fr;
+            }
+
+            .profile {
+                grid-row: auto;
+            }
+
+            .bottom {
+                grid-column: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Practical 1 - Unit 1: Personal profile webpage -->
+    <div class="page">
+        <aside class="card profile">
+            <div class="avatar">PK</div>
+            <h2>About Me</h2>
+            <p>Hello! I am <strong>Parmanand kumar</strong>. I am from Bihar and I am currently pursuing <strong>B.Tech in Computer Science and Engineering</strong> at Rungta International Skills University.</p>
+            <p>I am passionate about <em>technology</em>, <u>web development</u>, programming and learning new skills. I enjoy coding and solving practical problems.</p>
+        </aside>
+
+        <div class="right-column">
+            <section class="card section">
+                <h2>Educational Qualifications</h2>
+                <ol class="education">
+                    <li><strong>10th:</strong> ABR FOUNDATION SCHOOL - 2024</li>
+                    <li><strong>12th:</strong> Sri Sharda High School - 2026</li>
+                    <li><strong>B.Tech CSE:</strong> Rungta International Skills University - 1st Semester</li>
+                </ol>
+            </section>
+
+            <section class="card section">
+                <h2>My Hobbies</h2>
+                <ul class="hobbies">
+                    <li>Coding and Programming</li>
+                    <li>Playing Cricket</li>
+                    <li>Esports and Online Gaming</li>
+                </ul>
+            </section>
+        </div>
+
+        <div class="bottom">
+            <section class="card section skills">
+                <h2>My Skills</h2>
+                <div class="skill-list">
+                    <span class="skill">HTML</span>
+                    <span class="skill">Python</span>
+                    <span class="skill">MS Office</span>
+                </div>
+            </section>
+
+            <section class="card section goal">
+                <h2>Career Goal</h2>
+                <p>My career goal is to become a skilled engineer in my field and continuously improve my technical and professional abilities.</p>
+            </section>
+        </div>
+    </div>
+</body>
+</html>

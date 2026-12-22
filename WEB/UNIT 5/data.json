@@ -1,0 +1,48 @@
+{
+  "name": "Parmanand Kumar",
+  "shortName": "Parmanand",
+  "role": "B.Tech CSE · AI/ML Student",
+  "intro": "A curious technology enthusiast focused on web development, programming, and building practical solutions through continuous learning.",
+  "email": "parma7079@gmail.com",
+  "phone": "+91 70795 28665",
+  "phoneLink": "+917079528665",
+  "erp": "RU-26-01303",
+  "college": "Rungta International Skills University",
+  "education": [
+    {
+      "year": "2026 – Present",
+      "degree": "B.Tech — CSE (AI/ML)",
+      "institution": "Rungta International Skills University",
+      "detail": "1st Semester · ERP RU-26-01303"
+    },
+    {
+      "year": "2026",
+      "degree": "Higher Secondary",
+      "institution": "Sri Sharda High School",
+      "detail": "Intermediate education"
+    },
+    {
+      "year": "2024",
+      "degree": "Secondary",
+      "institution": "ABR Foundation School",
+      "detail": "Secondary education"
+    }
+  ],
+  "skills": [
+    {
+      "name": "HTML",
+      "description": "Semantic and accessible webpage structure.",
+      "level": "78%"
+    },
+    {
+      "name": "Python",
+      "description": "Programming fundamentals and problem solving.",
+      "level": "72%"
+    },
+    {
+      "name": "MS Office",
+      "description": "Document, spreadsheet, and presentation tools.",
+      "level": "82%"
+    }
+  ]
+}
